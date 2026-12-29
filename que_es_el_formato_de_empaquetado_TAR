@@ -5,6 +5,7 @@ copias de seguridad se guardaban en cintas (hasta no hace mucho aun era habitual
 
 El formato .TAR no es realmente un formato de compresión, sino de empaquetado. Es muy común en GNU/Linux y sirve
 para empaquetar,(no comprimir), varios archivos dentro de un solo.
+Los archivos creados con tar suelen denominarse tarballs. El código fuente se distribuye habitualmente en tarballs.
 
 Podemos empaquetar los diferentes archivos uno a uno, o bien ubicarlos dentro de un directorio y empaquetar el
 directorio completo. Si bien puedes utilizarlo como tal, lo más habitual es que se combine con un formato de
