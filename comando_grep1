@@ -11,6 +11,7 @@ Opciones:
 -c  Muestra la cantidad de líneas que cumplen con el patron que se busca, osea que arroja un número.
 -r  Hace la busqueda de forma recursiva en todos los archivos de un directorio o subdirectorio.
 -h  Para búsquedas multi-archivo, suprime los nombres de archivo de la salida.
+-E  Activa las expresiones regulares extendidas (necesarias para algunos de los metacaracteres más avanzados, como |, + y ?)
 
 Los metacaracteres para las expresiones regulares son los siguientes:
 ^ $ . [ ] { } - ? * + ( ) | \
