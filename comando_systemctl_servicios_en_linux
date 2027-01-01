@@ -17,7 +17,7 @@ encendido.
 sudo systemctl reload nombre_del_servicio: Recarga las nuevas configuraciones que hallamos hecho en un servicio sin
 detener o parar el servicio, es recomendable utilizar primero este metodo por ser el mas cariñoso a la hora de
 reiniciar un servicio, si no funciona, se procede con los otros metodos (start o restart).
-sudo systemctl (start, stop, restart) nombre-servicio: Para encender, apagar o reiniciar los servicios.
+sudo systemctl (start, stop, restart) nombre-servicio: Para iniciar, detener o reiniciar un servicio.
 sudo systemctl list-unit-files --type=service: Muestra los servicios disponibles en mi equipo.
 sudo systemctl list-units -t service --all: Para ver todos los servicios del sistema.
 
